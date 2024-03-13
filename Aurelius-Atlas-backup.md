@@ -25,15 +25,34 @@ For Elasticsearch backup you can use [Snapshot and restore API](https://www.elas
 
 ### Create a storage account and a container in Azure
 1. Go to https://portal.azure.com/
-2. Go to storage accounts service ![Zrzut ekranu 2024-03-13 143127.png](/.attachments/Zrzut%20ekranu%202024-03-13%20143127-09728c2f-d91b-4271-8329-7004a9235cb7.png)
-3. Create a new storage account ![Zrzut ekranu 2024-03-13 143220.png](/.attachments/Zrzut%20ekranu%202024-03-13%20143220-dfb365e0-e6b2-4593-a132-d0628a986f31.png)
-4. Set the account name. Optionally adjust the redundancy and access tier ![Zrzut ekranu 2024-03-13 144404.png](/.attachments/Zrzut%20ekranu%202024-03-13%20144404-c3dfdbe5-f1cb-4529-aca2-5f57d4abf1a7.png)![Zrzut ekranu 2024-03-13 144711.png](/.attachments/Zrzut%20ekranu%202024-03-13%20144711-258aec7a-6c6c-4c22-9ff1-8b397d77ada8.png)
+2. Go to storage accounts service 
+
+   <img width="560" alt="Zrzut ekranu 2024-03-13 143127" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/a576c8f2-28de-4264-9f7f-43a0cd39af1e">
+
+3. Create a new storage account 
+
+   <img width="239" alt="Zrzut ekranu 2024-03-13 143220" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/0233f3d5-4bb5-4bb4-ad65-041634000e89">
+
+4. Set the account name. Optionally adjust the redundancy and access tier 
+
+   <img width="477" alt="Zrzut ekranu 2024-03-13 144404" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/660a0904-9471-474b-8022-50e538cb7fe2">
+
+   <img width="483" alt="Zrzut ekranu 2024-03-13 144711" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/a4b51c7a-c400-49ae-916f-8df809a3585d">
+
 5. Review and create
 6. Once the account is created, go to Containers tab 
-![Zrzut ekranu 2024-03-13 154545.png](/.attachments/Zrzut%20ekranu%202024-03-13%20154545-4fe60ad4-6594-43ba-be3d-c050a21e8cfe.png)
-7. Create a new container ![image.png](/.attachments/image-54336a3d-aecc-492a-bc19-bb7d195bea70.png)![image.png](/.attachments/image-c14bcccb-bd6e-4a54-b95b-4ff7ed55bc80.png)
+
+   <img width="140" alt="Zrzut ekranu 2024-03-13 154545" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/97412587-cd83-474a-9375-ea972f3bff93">
+
+7. Create a new container 
+
+   <img width="221" alt="Zrzut ekranu 2024-03-13 170441" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/039674a6-9b13-4ce0-bfcc-4548799fee54">
+
+   <img width="244" alt="Zrzut ekranu 2024-03-13 170607" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/bcf49c1d-b2ec-4471-880a-039da6e6abc5">
+
 8. Go to Access keys tab 
-   ![image.png](/.attachments/image-f48a39fa-1c94-44a0-8cae-b8ae85372c5f.png)
+
+   <img width="136" alt="Zrzut ekranu 2024-03-13 171520" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/c1a0622f-8f69-45e1-9d0e-58bc93138f09">
 
 ### Register a repository
 1. Access Elastic's search pod/image, for example:
@@ -41,7 +60,9 @@ For Elasticsearch backup you can use [Snapshot and restore API](https://www.elas
    kubectl -n demo exec -it pod/elastic-search-es-default-0 -- bash
    ```
 2. Configure Elasticsearch's keystore with values from the Storage account's Access keys tab.
-   ![Zrzut ekranu 2024-03-13 172223.png](/.attachments/Zrzut%20ekranu%202024-03-13%20172223-bee8a00e-797f-4554-a25e-3f277e60e74b.png)
+   
+   <img width="415" alt="Zrzut ekranu 2024-03-13 172223" src="https://github.com/aureliusenterprise/Aurelius-Atlas-helm-chart/assets/155443057/e6593057-0f38-4840-86f0-9ec9d54a7466">
+
    ```
    bin/elasticsearch-keystore add azure.client.default.account
    bin/elasticsearch-keystore add azure.client.default.key
